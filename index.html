@@ -55,7 +55,7 @@
     .eyebrow { color: var(--accent); font-size: .72rem; margin: 0 0 24px; }
     h1 { font-size: clamp(3.2rem, 8vw, 6.7rem); line-height: .99; letter-spacing: -.075em; margin: 0; max-width: 850px; font-weight: 700; }
     h1 span { color: var(--accent); }
-    .hero-role { font-size: clamp(1rem, 2vw, 1.25rem); color: #c3d0d4; margin: 27px 0 14px; letter-spacing: -.02em; }
+    .hero-role { font-size: clamp(1rem, 2vw, 1.25rem); color: #405956; margin: 27px 0 14px; letter-spacing: -.02em; }
     .hero-copy { max-width: 620px; color: var(--muted); font-size: 1rem; margin: 0; }
     .actions { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 34px; }
     .btn { display: inline-flex; align-items: center; gap: 10px; padding: 13px 19px; border: 1px solid var(--line); border-radius: 4px; font-size: .8rem; font-weight: 700; transition: .25s ease; }
@@ -70,14 +70,14 @@
     h2 { margin: 0; font-size: clamp(2rem, 4vw, 3.35rem); line-height: 1.08; letter-spacing: -.06em; }
     .section-intro { color: var(--muted); max-width: 390px; font-size: .9rem; margin: 0; }
     .about-grid { display: grid; grid-template-columns: 1.15fr .85fr; gap: 90px; }
-    .about-text { color: #b4c2c7; font-size: 1rem; max-width: 650px; }
+    .about-text { color: #465957; font-size: 1rem; max-width: 650px; }
     .about-text p { margin: 0 0 20px; }
     .about-text strong { color: var(--text); font-weight: 600; }
     .skill-panel { border-left: 1px solid var(--line); padding-left: 35px; }
     .skill-panel h3 { margin: 0 0 20px; font-size: .95rem; }
     .tags { display: flex; flex-wrap: wrap; gap: 9px; }
-    .tag { font-family: "DM Mono", monospace; font-size: .67rem; color: #c3d2d6; padding: 7px 10px; border: 1px solid var(--line); border-radius: 3px; background: rgba(255,255,255,.018); }
-    .tag.featured { border-color: rgba(118,199,192,.35); color: var(--accent); background: var(--accent-soft); }
+    .tag { font-family: "DM Mono", monospace; font-size: .67rem; color: #405451; padding: 7px 10px; border: 1px solid var(--line); border-radius: 3px; background: rgba(255,255,255,.018); }
+    .tag.featured { border-color: #9bb9aa; color: #315f52; background: #e1ebe4; }
     .project-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
     .project-card { background: var(--panel); border: 1px solid var(--line); padding: 29px; min-height: 340px; display: flex; flex-direction: column; transition: transform .3s, border-color .3s, background .3s; position: relative; overflow: hidden; }
     .project-card:hover { transform: translateY(-6px); border-color: rgba(118,199,192,.55); background: var(--panel-2); }
@@ -111,7 +111,7 @@
     .contact-box h2 { max-width: 560px; }
     .contact-box p { color: var(--muted); margin: 18px 0 0; font-size: .88rem; }
     .contact-links { display: flex; flex-direction: column; gap: 13px; min-width: 210px; font-size: .82rem; }
-    .contact-links a { color: #c8d5d9; transition: color .2s; }
+    .contact-links a { color: #405956; font-weight: 700; transition: color .2s; }
     .contact-links a:hover { color: var(--accent); }
     footer { padding: 25px 0 35px; border-top: 1px solid var(--line); color: #74858c; font-size: .7rem; }
     .footer-inner { display: flex; justify-content: space-between; gap: 20px; }
@@ -169,10 +169,12 @@
     .lua-note strong { display:block; color:#557f73; margin-bottom:3px; }
     @keyframes luaPop { from{opacity:0;transform:translateY(6px)} to{opacity:1;transform:none} }
     @media(max-width:760px) {
+      .hero-profile {gap: 16px; }
+      .profile-photo { width: 95px; height: 95px; }
       .transition-grid { grid-template-columns:1fr; gap:25px; }
       .method-grid { grid-template-columns:1fr 1fr; }
       .lua-button { width:88px; }
-      .lua-note { max-width:165px; margin-bottom:42px; }
+      .lua-note { max-width:165px; margin-bottom:42px; }      
     }
     @media(prefers-reduced-motion:reduce) { .lua-button,.lua-note { transition:none; animation:none; } }
 
@@ -196,7 +198,33 @@
     <section class="hero" id="inicio" style="border-top:0">
       <div class="wrap">
         <p class="eyebrow">Portfólio · Análise de Dados</p>
-        <h1>Cristina Satie<br><span>Vatanabe.</span></h1>
+        <div class="hero-profile">
+    <img
+        src="assets/Cristina-perfil.jpg"
+        alt="Fotografia de Cristina Satie Vatanabe"
+        class="profile-photo"
+    >
+
+    <h1>Cristina Satie<br><span>Vatanabe.</span></h1>
+          /* Foto de perfil ao lado do nome */
+
+.hero-profile {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.profile-photo {
+    width: 145px;
+    height: 145px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center;
+    border: 3px solid #668f83;
+    box-shadow: 0 5px 20px rgba(29, 48, 49, 0.12);
+    flex-shrink: 0;
+}
+</div>
         <p class="hero-role">Data Analytics &nbsp;|&nbsp; Business Intelligence &nbsp;|&nbsp; Consumer Insights</p>
         <p class="hero-copy">Profissional com experiência em processos e planejamento na indústria, direcionando essa base de negócio para a análise de dados. Trabalho com SQL, Python, Excel e Power BI para organizar informações, investigar padrões e apoiar decisões.</p>
         <div class="actions">
