@@ -85,14 +85,38 @@ O que o PCP me ensinou já é, na prática, trabalho de dados:
 
 <img src="assets/divider.svg" alt="" width="100%">
 
-## 🗺️ Jornada
+## 🧭 Jornada
 
-- **2018** · Bacharelado em Engenharia de Produção, Instituto Mauá
-- **2020–2022** · Analista de PCP, Melhor Bocado: cadastros de produto no ERP, implantação do ERP TOTVS e preparação de base para APS
-- **2023** · MBA em PCP, PUC Minas
-- **2023–2026** · Programadora de Produção, Arcade Beauty Brasil: programação da produção, painel de capacidade e ferramenta de projeção de prazos
-- **2026** · Cursos de SQL e de Power BI; início do Bootcamp (Generation Brasil) e da pós no IFMG
-- **2027** · Conclusão do Bootcamp (jan) e da pós em Análise Estratégica de Dados (out), ambas previstas
+### 💼 Experiência profissional
+
+- **2023–2026 · Programadora de Produção | Arcade Beauty Brasil**  
+  Atuação em programação e acompanhamento da produção no segmento de cosméticos. Desenvolvimento de painel de capacidade produtiva e ferramenta para projeção de prazos, além do acompanhamento de indicadores de produção.
+
+- **jul/2020–out/2022 · PCP | Melhor Bocado**  
+  Atuação no Planejamento e Controle da Produção, com manutenção de cadastros de produtos no ERP, participação no início da implantação do TOTVS e preparação de base de dados para APS. Também apoiei a organização das rotinas do setor e o treinamento do coordenador de PCP.
+
+- **abr/2017–out/2017 · Estagiária | Itaú Unibanco**  
+  Apoio aos processos da área de cobrança, com mapeamento de processos, elaboração de fluxogramas e manuais e acompanhamento de prazos de atendimento.
+
+### 🎓 Formação acadêmica
+
+- **2026–2027 · Pós-graduação em Análise Estratégica de Dados | IFMG**  
+  Em andamento. Conclusão prevista para outubro de 2027.
+
+- **2023 · MBA em Planejamento e Controle da Produção | PUC Minas**
+
+- **2018 · Bacharelado em Engenharia de Produção | Instituto Mauá de Tecnologia**
+
+### 📚 Formação complementar e desenvolvimento profissional
+
+- **2026–2027 · Bootcamp de Empregabilidade em Dados | Generation Brasil**  
+  Em andamento. Conclusão prevista para janeiro de 2027.
+
+- **2025–atual · Estudos de SQL | Teo Me Why**  
+  Desenvolvimento de conhecimentos em consultas, junções, subconsultas, CTEs e funções de janela.
+
+- **2026 · Estudos de Power BI**  
+  Desenvolvimento de competências em Power Query, modelagem de dados, DAX e construção de dashboards.
 
 <img src="assets/divider.svg" alt="" width="100%">
 
