@@ -75,8 +75,7 @@
       <text x="56" y="128" font-size="52" font-weight="700" fill="#FFF8F0">Cristina <tspan fill="#F4B6C2">Vatanabe</tspan></text>
       <rect x="56" y="146" width="64" height="3" rx="1.5" fill="#E8C27A"/>
       <text x="56" y="188" font-size="24" fill="#FADADD">Análise de Dados &amp; Business Intelligence</text>
-      <text x="56" y="218" font-size="15" fill="#CFC3E6">Transformando dados em decisões de negócio</text>
-
+      
       <g font-size="13" fill="#FFF8F0" text-anchor="middle">
         <rect x="56" y="240" width="56" height="28" rx="14" fill="#FFFFFF" fill-opacity=".1" stroke="#F4B6C2" stroke-opacity=".55"/>
         <text x="84" y="259">SQL</text>
